@@ -1,0 +1,17 @@
+{
+  "name": "piclimit",
+  "version": "1.0.0",
+  "description": "Batch-compress images below a strict per-file byte limit, locally in the browser",
+  "private": true,
+  "license": "MIT",
+  "repository": "https://github.com/lamour31/piclimit",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node build.cjs && node --test tests/engine.cjs tests/app.cjs"
+  },
+  "devDependencies": {
+    "jszip": "3.10.1",
+    "playwright": "1.62.1",
+    "sharp": "0.35.6"
+  }
+}
