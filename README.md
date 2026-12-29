@@ -2,13 +2,13 @@
 
 把一批图片压到**每张小于 200 KB**，或者你指定的其他上限。拖进图片，点一次压缩，下载 ZIP。整个过程都在本机完成。
 
-[下载项目 ZIP](https://github.com/lamour31/piclimit/archive/refs/heads/main.zip) · [查看单文件版](./index.html) · [English](#english) · [反馈问题](https://github.com/lamour31/piclimit/issues)
+**[打开轻图，立即试用](https://lamour31.github.io/piclimit/)** · [下载项目 ZIP](https://github.com/lamour31/piclimit/archive/refs/heads/main.zip) · [English](#english) · [反馈问题](https://github.com/lamour31/piclimit/issues)
 
 ![轻图批量压缩结果，三张照片都小于 200 KB](docs/results.png)
 
 ## 30 秒试用
 
-1. 解压后双击根目录的 `index.html`。只保留这个文件也能离线使用，推荐新版 Edge 或 Chrome。
+1. [打开在线版](https://lamour31.github.io/piclimit/)，或点击页面顶部的「下载离线版」保存单个 HTML 文件。使用项目 ZIP 时，解压后双击根目录的 `index.html`。推荐新版 Edge 或 Chrome。
 2. 点「试用示例」，或选择图片、文件夹、拖放文件、粘贴截图。
 3. 选择单张大小上限，点「开始压缩」。点击缩略图，拖动中线对比画质。
 4. 一张图可直接保存，多张图可打包下载。损坏或未达标的图片会列出原因，不会混进压缩包。
@@ -44,7 +44,7 @@
 
 ## English
 
-**Compress a batch of images under a strict per-file byte limit.** Download the [ZIP](https://github.com/lamour31/piclimit/archive/refs/heads/main.zip), extract it and open the root `index.html` in a recent Chrome or Edge browser. The HTML file works on its own, including offline. The interface is in Simplified Chinese.
+**[Open PicLimit](https://lamour31.github.io/piclimit/)** to compress images under a strict per-file byte limit. Click **下载离线版** to save a standalone HTML file, or extract the [ZIP](https://github.com/lamour31/piclimit/archive/refs/heads/main.zip) and open the root `index.html` in a recent Chrome or Edge browser. The interface is in Simplified Chinese.
 
 1. Drop files on the page or click **试用示例** to try three built-in examples.
 2. Set the limit per image. The default of 200 KB means **less than 200,000 bytes**. Choose Auto, JPG, WebP or PNG.
